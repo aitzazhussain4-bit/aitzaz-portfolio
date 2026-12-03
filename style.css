@@ -85,7 +85,14 @@ header {
     color: #cbd5e1;
     margin-bottom: 25px;
 }
-
+ .profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    margin-bottom: 20px;
+}
 .btn {
     display: inline-block;
     background-color: #0ea5e9;
